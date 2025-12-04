@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: PlusJakartaSans;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgb(51, 51, 51);
+  color: rgb(36, 36, 36);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  --primary-color: rgb(9, 78, 121);
+  --primary-color-dark: rgb(7, 57, 88);
+  --primary-color-hover: rgb(9, 78, 121, 0.9);
+  --primary-color-tint: rgba(9, 69, 121, 0.1);
+}
+
+.header-nav {
+  position: absolute;
+  right: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  z-index: 100;
+}
+
+.sticky {
+  border-bottom: 1px solid whitesmoke;
+  background-color: #fff;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  transition: 0.2s ease-out;
+}
+
+.sticky .nav-btn {
+  background-color: var(--primary-color);
+}
+
+.sticky .nav-btn .btn-primary-icon-container {
+  color: #000;
+  background-color: #fff;
+}
+.sticky .nav-btn span {
+  color: #fff;
+}
+
+.logo-container .logo {
+  width: 50px;
+}
+
+/* Btn Primary */
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 6px 6px 6px 20px;
+  max-width: fit-content;
+  border: none;
+  border-radius: 50px;
+}
+
+.btn-primary:hover {
+  cursor: pointer;
+}
+
+.btn-primary:hover .btn-primary-icon-container {
+  transform: rotate(90deg);
+  background-color: var(--primary-color-hover);
+}
+
+.btn-primary-text {
+  color: #000;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: Figtree;
+}
+
+.btn-primary-icon-container {
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease;
+}
